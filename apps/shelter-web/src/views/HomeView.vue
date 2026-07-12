@@ -4,6 +4,6 @@ import NxWelcome from '../app/NxWelcome.vue';
 
 <template>
   <main>
-    <NxWelcome title="@open-shelter-kit/apps" />
+    <NxWelcome title="@open-shelter-kit/shelter-web" />
   </main>
 </template>

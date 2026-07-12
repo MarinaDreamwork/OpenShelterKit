@@ -4,7 +4,7 @@ import vue from '@vitejs/plugin-vue';
 
 export default defineConfig(() => ({
   root: import.meta.dirname,
-  cacheDir: '../node_modules/.vite/apps',
+  cacheDir: '../../node_modules/.vite/apps/shelter-web',
   server: {
     port: 4200,
     host: 'localhost',
@@ -27,7 +27,7 @@ export default defineConfig(() => ({
     },
   },
   test: {
-    name: '@open-shelter-kit/apps',
+    name: '@open-shelter-kit/shelter-web',
     watch: false,
     globals: true,
     environment: 'jsdom',
