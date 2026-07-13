@@ -8,7 +8,8 @@
     "lint:fix": "nx run-many -t lint --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "typecheck": "nx run-many -t typecheck"
+    "typecheck": "nx run-many -t typecheck",
+    "prepare": "husky"
   },
   "private": true,
   "devDependencies": {
@@ -31,8 +32,10 @@
     "eslint": "^9.8.0",
     "eslint-config-prettier": "^10.0.0",
     "eslint-plugin-vue": "^9.16.1",
+    "husky": "^9.1.7",
     "jiti": "2.4.2",
     "jsdom": "^27.1.0",
+    "lint-staged": "^17.0.8",
     "nx": "23.0.2",
     "prettier": "~3.6.2",
     "sass": "^1.97.2",
