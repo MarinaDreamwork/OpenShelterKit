@@ -7,8 +7,6 @@ describe('App', () => {
   it('renders properly', async () => {
     const wrapper = mount(App, { global: { plugins: [router] } });
     await router.isReady();
-    expect(wrapper.text()).toContain(
-      'Welcome @open-shelter-kit/shelter-web 👋',
-    );
+    expect(wrapper.text()).toContain('Welcome @open-shelter-kit/shelter-web 👋');
   });
 });

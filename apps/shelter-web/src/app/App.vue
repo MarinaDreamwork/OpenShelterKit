@@ -3,17 +3,11 @@ import { RouterLink, RouterView } from 'vue-router';
 </script>
 
 <template>
-  <h1 class="text-4xl text-blue-700">
-    Hello Open Shelter Kit
-  </h1>
+  <h1 class="text-4xl text-blue-700">Hello Open Shelter Kit</h1>
   <header>
     <nav>
-      <RouterLink to="/"> 
-        Home
-      </RouterLink>
-      <RouterLink to="/about">
-        About
-      </RouterLink>
+      <RouterLink to="/"> Home </RouterLink>
+      <RouterLink to="/about"> About </RouterLink>
     </nav>
   </header>
   <RouterView />
@@ -25,7 +19,7 @@ header {
   max-width: 100vw;
 }
 
-nav>a {
+nav > a {
   padding-left: 1rem;
   padding-right: 1rem;
 }
